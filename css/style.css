@@ -1,0 +1,237 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+body {
+  background-color: black;
+  font-size: 4rem;
+  font-family: Times, serif;
+  font-family: 'Bebas Neue', cursive;
+  padding: 0;
+  margin: 0;
+}
+
+h1 {
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-size: 4rem;
+}
+
+.div3 h1 {
+  justify-content: center;
+  align-items: center;
+  font-size: 4rem;
+  text-align: left;
+  margin-bottom: 0;
+}
+
+.extra {
+  font-size: 2rem !important;
+  margin-top: 0;
+  padding-top: 0;
+}
+
+h2 {
+  color: white;
+  font-size: 3rem;
+  text-align: center;
+}
+
+h3 {
+  color: white;
+  font-size: 2rem;
+  text-align: center;
+}
+
+a {
+  color: white;
+  font-size: 1.5rem;
+  padding: 20px;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #CCCCFF;
+  font-size: 1.6rem;
+}
+
+nav {
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Ausrichtung vom Navi-Text rechts  */
+.right {
+  display: flex;
+}
+
+.firstlink {
+  font-size: 2rem;
+}
+
+.firstlink:hover {
+  font-size: 2.2rem;
+}
+
+.hauptseite {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 1fr;
+  grid-column-gap: 0px;
+  grid-row-gap: 0px;
+}
+
+.div1 {
+   grid-area: 1 / 1 / 2 / 2;
+   height: 50vw;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   flex-direction: column;
+ }
+.div2 {
+  grid-area: 1 / 2 / 2 / 3;
+  height: 50vw;
+}
+.div3 {
+  grid-area: 1 / 3 / 2 / 4;
+  height: 50vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+
+.me {
+  object-fit: cover;
+}
+
+.div2 img {
+  width: 100%;
+  height: 80%;
+}
+
+.div1 img {
+  width: 450px;
+  height: 250px;
+  align-items: center;
+  cursor: pointer;
+}
+
+/*Div um die Bilder, damit sie nebeneinander sein können*/
+.bilder {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  justify-content: center;
+  align-content: center;
+  justify-items: center;
+  align-items: center;
+  margin-top: 50px;
+}
+
+/*Div um die einzele Bilder und Text, damit sie übereinander sein können*/
+/* .hauptbilder {
+    width:  400px;
+    height: 200px;
+    object-fit: cover;
+    padding: 20px;
+
+}
+
+.hauptbilder:hover {
+    width:  410px;
+    height: 210px;
+    object-fit: cover;
+    padding: 20px;
+} */
+
+.image {
+	position: relative;
+}
+
+.image__img {
+	display: block;
+  width:  400px;
+  height: 200px;
+  object-fit: cover;
+  padding: 30px;
+}
+
+.image__overlay {
+	position: absolute;
+	top: 0;
+	left: 0;
+  width:  400px;
+  height: 200px;
+	background: rgba(0, 0, 0, 0.6);
+	color: #ffffff;
+	display: flex;
+	flex-direction: column;
+  justify-content: center;
+	align-items: center;
+	opacity: 0;
+	transition: opacity 0.25s;
+  cursor: pointer;
+  padding: 30px;
+}
+
+.image__overlay--blur {
+	backdrop-filter: blur(5px);
+}
+
+/* .image__overlay--primary {
+	background: #009578;
+} */
+
+.image__overlay>* {
+	transform: translateY(20px);
+	transition: transform 0.25s ease;
+}
+
+.image__overlay:hover {
+	opacity: 1;
+}
+
+.image__overlay:hover>* {
+	transform: translateY(0);
+}
+
+.image__title {
+	font-size: 37px;
+	font-weight: bold;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+
+.image__description {
+	font-size: 20px;
+  margin: 0;
+  padding-top: 20px;
+  text-align: center;
+}
+
+.image__year {
+	font-size: 20px;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+footer {
+  color: #FAF9F6;
+  font-family: 'Gothic';
+  font-size: 18px;
+  font-weight: lighter;
+  opacity: 80%;
+  margin-top: 80px;
+  text-align: center;
+}
+
+.email {
+  font-size: 20px;
+}
+
+*/
